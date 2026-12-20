@@ -1,0 +1,23 @@
+{
+  "name": "ksrtc-search",
+  "version": "1.1.0",
+  "description": "KSRTC Karnataka Bus Timings Search Engine (PDF ETL + SQLite FTS5 + Express + React)",
+  "type": "module",
+  "scripts": {
+    "etl:fetch": "python3 etl/fetch_pdfs.py",
+    "etl:parse": "python3 etl/parse_pdfs.py",
+    "etl:db": "python3 etl/build_db.py",
+    "etl:static": "python3 etl/export_static_json.py",
+    "etl": "npm run etl:fetch && npm run etl:parse && npm run etl:db && npm run etl:static",
+    "server": "node server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test:api": "node server/test_api.mjs"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

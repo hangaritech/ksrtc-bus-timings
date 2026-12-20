@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-20T17:26:35.696861+00:00",
+  "total_stations": 152,
+  "parsed_ok": 148,
+  "ocr_used": 11,
+  "empty_or_failed": 4,
+  "total_schedules": 44412,
+  "problem_stations": [
+    {
+      "name": "CHANNAPATTANA",
+      "status": "empty",
+      "method": "ocr",
+      "error": null
+    },
+    {
+      "name": "CHIKBALLAPUR",
+      "status": "failed",
+      "method": "none",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "name": "SORABA",
+      "status": "failed",
+      "method": "none",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "name": "VITLA",
+      "status": "empty",
+      "method": "ocr",
+      "error": null
+    }
+  ]
+}

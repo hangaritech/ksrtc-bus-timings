@@ -1,0 +1,1529 @@
+{
+  "source_url": "https://ksrtc.karnataka.gov.in/new-page/Bus%20station%20wise%20services/en",
+  "fetched_at": "2026-12-20T17:08:40.008698+00:00",
+  "total_links": 152,
+  "downloaded": 150,
+  "failed": 2,
+  "files": [
+    {
+      "index": 1,
+      "label": "ALURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/ALUR.pdf",
+      "filename": "001_ALURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/001_ALURU.pdf",
+      "size_bytes": 46222,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 2,
+      "label": "ANEKAL",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/ANEKAL.pdf",
+      "filename": "002_ANEKAL.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/002_ANEKAL.pdf",
+      "size_bytes": 171663,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 3,
+      "label": "ARAKALAGUDU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Arakalagudu.pdf",
+      "filename": "003_ARAKALAGUDU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/003_ARAKALAGUDU.pdf",
+      "size_bytes": 607231,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 4,
+      "label": "ARASIKERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/ARSIKERE.pdf",
+      "filename": "004_ARASIKERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/004_ARASIKERE.pdf",
+      "size_bytes": 656234,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 5,
+      "label": "AREHALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/AREHALLI.pdf",
+      "filename": "005_AREHALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/005_AREHALLI.pdf",
+      "size_bytes": 240765,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 6,
+      "label": "B C ROAD",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BCRoad.pdf",
+      "filename": "006_B_C_ROAD.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/006_B_C_ROAD.pdf",
+      "size_bytes": 247893,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 7,
+      "label": "BAGEPALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Bagepalli.pdf",
+      "filename": "007_BAGEPALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/007_BAGEPALLI.pdf",
+      "size_bytes": 401764,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 8,
+      "label": "BANAWARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BANAVARA.pdf",
+      "filename": "008_BANAWARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/008_BANAWARA.pdf",
+      "size_bytes": 539242,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 9,
+      "label": "BANGARPETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BNGP_KLR.pdf",
+      "filename": "009_BANGARPETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/009_BANGARPETE.pdf",
+      "size_bytes": 523941,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 10,
+      "label": "BELUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BELUR.pdf",
+      "filename": "010_BELUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/010_BELUR.pdf",
+      "size_bytes": 490216,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 11,
+      "label": "BENGALURU-KEMPEGOWDA BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BengaluruKempegowda.pdf",
+      "filename": "011_BENGALURU-KEMPEGOWDA_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/011_BENGALURU-KEMPEGOWDA_BUS_STAND.pdf",
+      "size_bytes": 1274725,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 12,
+      "label": "BENGALURU-MYSORE ROAD BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BengaluruMysoreRoad.pdf",
+      "filename": "012_BENGALURU-MYSORE_ROAD_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/012_BENGALURU-MYSORE_ROAD_BUS_STAND.pdf",
+      "size_bytes": 454787,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 13,
+      "label": "BENGALURU-SHANTINAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BengaluruSHANTINAGARA.pdf",
+      "filename": "013_BENGALURU-SHANTINAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/013_BENGALURU-SHANTINAGARA.pdf",
+      "size_bytes": 269166,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 14,
+      "label": "BETTADAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/busstops/Bettadapura_MYSR.pdf",
+      "filename": "014_BETTADAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/014_BETTADAPURA.pdf",
+      "size_bytes": 448669,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 15,
+      "label": "BHADRAVATHI",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/BHADRAVATHI_1762859956.pdf",
+      "filename": "015_BHADRAVATHI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/015_BHADRAVATHI.pdf",
+      "size_bytes": 459559,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 16,
+      "label": "BHARAMASAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/Bharamasagara_1765279042.pdf",
+      "filename": "016_BHARAMASAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/016_BHARAMASAGARA.pdf",
+      "size_bytes": 348941,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 17,
+      "label": "BILIKERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Bilikere.pdf",
+      "filename": "017_BILIKERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/017_BILIKERE.pdf",
+      "size_bytes": 404320,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 18,
+      "label": "BIRUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/BIRUR.pdf",
+      "filename": "018_BIRUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/018_BIRUR.pdf",
+      "size_bytes": 469780,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 19,
+      "label": "C R PATNA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/CHANNARAYAPATNA.pdf",
+      "filename": "019_C_R_PATNA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/019_C_R_PATNA.pdf",
+      "size_bytes": 888001,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 20,
+      "label": "CHIKKABALLAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/CHALLAKERE.pdf",
+      "filename": "020_CHIKKABALLAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/020_CHIKKABALLAPURA.pdf",
+      "size_bytes": 564161,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 21,
+      "label": "CHAMARAJANAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Chamrajnagar_CJR.pdf",
+      "filename": "021_CHAMARAJANAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/021_CHAMARAJANAGARA.pdf",
+      "size_bytes": 637504,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 22,
+      "label": "CHAMUNDI HILLS",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Chamundihills_MYSR.pdf",
+      "filename": "022_CHAMUNDI_HILLS.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/022_CHAMUNDI_HILLS.pdf",
+      "size_bytes": 464592,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 23,
+      "label": "CHANNAPATTANA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/CHANNAPATTANA.pdf",
+      "filename": "023_CHANNAPATTANA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/023_CHANNAPATTANA.pdf",
+      "size_bytes": 172845,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 24,
+      "label": "CHENNAI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/CHENNAI.pdf",
+      "filename": "024_CHENNAI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/024_CHENNAI.pdf",
+      "size_bytes": 319485,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 25,
+      "label": "CHIKBALLAPUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Camp%20site.pdf",
+      "filename": "025_CHIKBALLAPUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/025_CHIKBALLAPUR.pdf",
+      "size_bytes": 0,
+      "status": "failed",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "index": 26,
+      "label": "CHIKKAMAGALUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/CHIKMAGALUR.pdf",
+      "filename": "026_CHIKKAMAGALUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/026_CHIKKAMAGALUR.pdf",
+      "size_bytes": 857078,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 27,
+      "label": "CHIKKANAYAKANAHALLI BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/ChikkanayakanahalliBS.pdf",
+      "filename": "027_CHIKKANAYAKANAHALLI_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/027_CHIKKANAYAKANAHALLI_BUS_STAND.pdf",
+      "size_bytes": 255142,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 28,
+      "label": "CHINTAMANI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Chinthamani.pdf",
+      "filename": "028_CHINTAMANI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/028_CHINTAMANI.pdf",
+      "size_bytes": 484853,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 29,
+      "label": "CHITRADURGA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/Chitradurga_1765278563.pdf",
+      "filename": "029_CHITRADURGA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/029_CHITRADURGA.pdf",
+      "size_bytes": 287688,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 30,
+      "label": "COIMBATORE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/COIMBATORE.pdf",
+      "filename": "030_COIMBATORE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/030_COIMBATORE.pdf",
+      "size_bytes": 325177,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 31,
+      "label": "DABASPETE BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/DabaspeteBS.pdf",
+      "filename": "031_DABASPETE_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/031_DABASPETE_BUS_STAND.pdf",
+      "size_bytes": 271526,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 32,
+      "label": "DAVANAGERE",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/DAVANAGAERE_1765273554.pdf",
+      "filename": "032_DAVANAGERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/032_DAVANAGERE.pdf",
+      "size_bytes": 456961,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 33,
+      "label": "DHARMASTALA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/DharmasthalaNewBusstand.pdf",
+      "filename": "033_DHARMASTALA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/033_DHARMASTALA.pdf",
+      "size_bytes": 78561,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 34,
+      "label": "DODDABALLAPUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Doddaballapur.pdf",
+      "filename": "034_DODDABALLAPUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/034_DODDABALLAPUR.pdf",
+      "size_bytes": 398868,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 35,
+      "label": "ERNAKULAM",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/ERNAKULAM.pdf",
+      "filename": "035_ERNAKULAM.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/035_ERNAKULAM.pdf",
+      "size_bytes": 228026,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 36,
+      "label": "GANDASI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/GANDSI.pdf",
+      "filename": "036_GANDASI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/036_GANDASI.pdf",
+      "size_bytes": 274800,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 37,
+      "label": "GOWRIBIDANUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Gowribidanur.pdf",
+      "filename": "037_GOWRIBIDANUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/037_GOWRIBIDANUR.pdf",
+      "size_bytes": 383444,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 38,
+      "label": "GUBBI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/GubbiBS.pdf",
+      "filename": "038_GUBBI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/038_GUBBI.pdf",
+      "size_bytes": 194386,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 39,
+      "label": "GUDIBANDE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Gudibande.pdf",
+      "filename": "039_GUDIBANDE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/039_GUDIBANDE.pdf",
+      "size_bytes": 272769,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 40,
+      "label": "GUNDLUPETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Gundlupete_CJR.pdf",
+      "filename": "040_GUNDLUPETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/040_GUNDLUPETE.pdf",
+      "size_bytes": 649734,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 41,
+      "label": "H.D.KOTE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HDKopte_MYSR.pdf",
+      "filename": "041_H_D_KOTE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/041_H_D_KOTE.pdf",
+      "size_bytes": 524894,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 42,
+      "label": "HALEBEEDU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HALEBEEDU.pdf",
+      "filename": "042_HALEBEEDU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/042_HALEBEEDU.pdf",
+      "size_bytes": 322663,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 43,
+      "label": "HANURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hanuru_CJR.pdf",
+      "filename": "043_HANURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/043_HANURU.pdf",
+      "size_bytes": 502882,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 44,
+      "label": "HARAPPANAHALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HARAPPANAHALLI.pdf",
+      "filename": "044_HARAPPANAHALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/044_HARAPPANAHALLI.pdf",
+      "size_bytes": 188208,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 45,
+      "label": "HARIHARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HARIHARA.pdf",
+      "filename": "045_HARIHARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/045_HARIHARA.pdf",
+      "size_bytes": 985386,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 46,
+      "label": "HAROHALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HAROHALLI.pdf",
+      "filename": "046_HAROHALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/046_HAROHALLI.pdf",
+      "size_bytes": 201398,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 47,
+      "label": "HASSAN",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hassan.pdf",
+      "filename": "047_HASSAN.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/047_HASSAN.pdf",
+      "size_bytes": 1232208,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 48,
+      "label": "HASSAN CITY",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HASSANCITYBUSSTAND.pdf",
+      "filename": "048_HASSAN_CITY.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/048_HASSAN_CITY.pdf",
+      "size_bytes": 750358,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 49,
+      "label": "HEBBALE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hebbale.pdf",
+      "filename": "049_HEBBALE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/049_HEBBALE.pdf",
+      "size_bytes": 232795,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 50,
+      "label": "HEBBURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HebburuBS.pdf",
+      "filename": "050_HEBBURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/050_HEBBURU.pdf",
+      "size_bytes": 187905,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 51,
+      "label": "HIRIYUR",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/Hiriyuru_1762847878.pdf",
+      "filename": "051_HIRIYUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/051_HIRIYUR.pdf",
+      "size_bytes": 445362,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 52,
+      "label": "HOLALKERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Holalkere.pdf",
+      "filename": "052_HOLALKERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/052_HOLALKERE.pdf",
+      "size_bytes": 464734,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 53,
+      "label": "HOLENARASIPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Holenarasipura.pdf",
+      "filename": "053_HOLENARASIPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/053_HOLENARASIPURA.pdf",
+      "size_bytes": 955366,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 54,
+      "label": "HONNALI",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/HONNALI_1762852124.pdf",
+      "filename": "054_HONNALI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/054_HONNALI.pdf",
+      "size_bytes": 307667,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 55,
+      "label": "HOSADURGA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hosadurga.pdf",
+      "filename": "055_HOSADURGA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/055_HOSADURGA.pdf",
+      "size_bytes": 445815,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 56,
+      "label": "HOSURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hosuru.pdf",
+      "filename": "056_HOSURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/056_HOSURU.pdf",
+      "size_bytes": 25693,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 57,
+      "label": "HULIYUR DURGA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/HuliyurDurgaBS.pdf",
+      "filename": "057_HULIYUR_DURGA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/057_HULIYUR_DURGA.pdf",
+      "size_bytes": 199008,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 58,
+      "label": "HULLAHALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hullahalli_CJR.pdf",
+      "filename": "058_HULLAHALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/058_HULLAHALLI.pdf",
+      "size_bytes": 503497,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 59,
+      "label": "HUNSUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Hunasur_MYSR.pdf",
+      "filename": "059_HUNSUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/059_HUNSUR.pdf",
+      "size_bytes": 570827,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 60,
+      "label": "ILAWALA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Ilawala_MYSR.pdf",
+      "filename": "060_ILAWALA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/060_ILAWALA.pdf",
+      "size_bytes": 450114,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 61,
+      "label": "J.C.PURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/JC%20Pura.pdf",
+      "filename": "061_J_C_PURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/061_J_C_PURA.pdf",
+      "size_bytes": 12225,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 62,
+      "label": "JAGALURU",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/JAGALURU_1765272997.pdf",
+      "filename": "062_JAGALURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/062_JAGALURU.pdf",
+      "size_bytes": 212553,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 63,
+      "label": "JAVAGAL",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/JAVAGL.pdf",
+      "filename": "063_JAVAGAL.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/063_JAVAGAL.pdf",
+      "size_bytes": 292865,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 64,
+      "label": "JAYACHAMARAJAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/JCPURA.pdf",
+      "filename": "064_JAYACHAMARAJAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/064_JAYACHAMARAJAPURA.pdf",
+      "size_bytes": 250850,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 65,
+      "label": "K R NAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KRNagara_MYSR.pdf",
+      "filename": "065_K_R_NAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/065_K_R_NAGARA.pdf",
+      "size_bytes": 557253,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 66,
+      "label": "KADURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KADUR.pdf",
+      "filename": "066_KADURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/066_KADURU.pdf",
+      "size_bytes": 664355,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 67,
+      "label": "KALASAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KALSAPURA.pdf",
+      "filename": "067_KALASAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/067_KALASAPURA.pdf",
+      "size_bytes": 246434,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 68,
+      "label": "KANAKAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KANAKAPURA.pdf",
+      "filename": "068_KANAKAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/068_KANAKAPURA.pdf",
+      "size_bytes": 205928,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 69,
+      "label": "KANKATTE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KANKATTE.pdf",
+      "filename": "069_KANKATTE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/069_KANKATTE.pdf",
+      "size_bytes": 235843,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 70,
+      "label": "KATTEMALALAVADI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kattemalalavadi.pdf",
+      "filename": "070_KATTEMALALAVADI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/070_KATTEMALALAVADI.pdf",
+      "size_bytes": 89762,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 71,
+      "label": "KGF BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KGF_KLR.pdf",
+      "filename": "071_KGF_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/071_KGF_BUS_STAND.pdf",
+      "size_bytes": 456543,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 72,
+      "label": "KITTURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kittur.pdf",
+      "filename": "072_KITTURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/072_KITTURU.pdf",
+      "size_bytes": 17508,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 73,
+      "label": "KODLIPETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KODLIPETE.pdf",
+      "filename": "073_KODLIPETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/073_KODLIPETE.pdf",
+      "size_bytes": 250019,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 74,
+      "label": "KOLARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KLR_KLR.pdf",
+      "filename": "074_KOLARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/074_KOLARA.pdf",
+      "size_bytes": 906278,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 75,
+      "label": "KOLLEGALA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kollegala_CJR.pdf",
+      "filename": "075_KOLLEGALA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/075_KOLLEGALA.pdf",
+      "size_bytes": 685259,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 76,
+      "label": "KORATAGERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Koratagere.pdf",
+      "filename": "076_KORATAGERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/076_KORATAGERE.pdf",
+      "size_bytes": 254928,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 77,
+      "label": "KOTTIGEHARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KOTTIGEHARA.pdf",
+      "filename": "077_KOTTIGEHARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/077_KOTTIGEHARA.pdf",
+      "size_bytes": 281095,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 78,
+      "label": "KOZHIKODE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KOZHIKODE.pdf",
+      "filename": "078_KOZHIKODE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/078_KOZHIKODE.pdf",
+      "size_bytes": 229413,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 79,
+      "label": "K.R PETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KRPeteBusStand.pdf",
+      "filename": "079_K_R_PETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/079_K_R_PETE.pdf",
+      "size_bytes": 295259,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 80,
+      "label": "KUKKESUBRAHMANYA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KukkeSubrahmanya.pdf",
+      "filename": "080_KUKKESUBRAHMANYA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/080_KUKKESUBRAHMANYA.pdf",
+      "size_bytes": 119685,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 81,
+      "label": "KUMBARA KOPPALU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kumbarakoppalu_MYSR.pdf",
+      "filename": "081_KUMBARA_KOPPALU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/081_KUMBARA_KOPPALU.pdf",
+      "size_bytes": 396800,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 82,
+      "label": "KUNDAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kundapura.pdf",
+      "filename": "082_KUNDAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/082_KUNDAPURA.pdf",
+      "size_bytes": 118633,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 83,
+      "label": "KUNIGAL",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kunigal.pdf",
+      "filename": "083_KUNIGAL.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/083_KUNIGAL.pdf",
+      "size_bytes": 519583,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 84,
+      "label": "KUSHALANAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/KushalaNagara.pdf",
+      "filename": "084_KUSHALANAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/084_KUSHALANAGARA.pdf",
+      "size_bytes": 195557,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 85,
+      "label": "KUVEMPUNAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Kuvempunagara_MYSR.pdf",
+      "filename": "085_KUVEMPUNAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/085_KUVEMPUNAGARA.pdf",
+      "size_bytes": 486436,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 86,
+      "label": "MADDURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MaddurBusStand.pdf",
+      "filename": "086_MADDURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/086_MADDURU.pdf",
+      "size_bytes": 324761,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 87,
+      "label": "MADHUGIRI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Madhugiri.pdf",
+      "filename": "087_MADHUGIRI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/087_MADHUGIRI.pdf",
+      "size_bytes": 264838,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 88,
+      "label": "MADIKERI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MADIKERI.pdf",
+      "filename": "088_MADIKERI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/088_MADIKERI.pdf",
+      "size_bytes": 247933,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 89,
+      "label": "MAGADI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MAGADI.pdf",
+      "filename": "089_MAGADI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/089_MAGADI.pdf",
+      "size_bytes": 170529,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 90,
+      "label": "MALAVALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MalavalliBusStand.pdf",
+      "filename": "090_MALAVALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/090_MALAVALLI.pdf",
+      "size_bytes": 366203,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 91,
+      "label": "MALURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MLR_KLR.pdf",
+      "filename": "091_MALURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/091_MALURU.pdf",
+      "size_bytes": 506639,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 92,
+      "label": "MANDIKAL",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Mandikal.pdf",
+      "filename": "092_MANDIKAL.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/092_MANDIKAL.pdf",
+      "size_bytes": 249746,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 93,
+      "label": "MANDYA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MandyaBusStand.pdf",
+      "filename": "093_MANDYA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/093_MANDYA.pdf",
+      "size_bytes": 350293,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 94,
+      "label": "MANGALURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Mangaluru.pdf",
+      "filename": "094_MANGALURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/094_MANGALURU.pdf",
+      "size_bytes": 315836,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 95,
+      "label": "MIRLE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Mirle.pdf",
+      "filename": "095_MIRLE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/095_MIRLE.pdf",
+      "size_bytes": 10147,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 96,
+      "label": "M.M HILLS",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MMHills_CJR.pdf",
+      "filename": "096_M_M_HILLS.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/096_M_M_HILLS.pdf",
+      "size_bytes": 444926,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 97,
+      "label": "MUDIGERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MUDIGERE.pdf",
+      "filename": "097_MUDIGERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/097_MUDIGERE.pdf",
+      "size_bytes": 362346,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 98,
+      "label": "MULBAGAL",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MBL_KLR.pdf",
+      "filename": "098_MULBAGAL.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/098_MULBAGAL.pdf",
+      "size_bytes": 510434,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 99,
+      "label": "MUMBAI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MUMBAI.pdf",
+      "filename": "099_MUMBAI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/099_MUMBAI.pdf",
+      "size_bytes": 309866,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 100,
+      "label": "MYSURU BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MysoreBS_MYSR.pdf",
+      "filename": "100_MYSURU_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/100_MYSURU_BUS_STAND.pdf",
+      "size_bytes": 826638,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 101,
+      "label": "MYSURU CITY BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/MysuruCityBS_MYSR.pdf",
+      "filename": "101_MYSURU_CITY_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/101_MYSURU_CITY_BUS_STAND.pdf",
+      "size_bytes": 1608162,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 102,
+      "label": "NAGAMANGALA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/NagamangalaBusStand.pdf",
+      "filename": "102_NAGAMANGALA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/102_NAGAMANGALA.pdf",
+      "size_bytes": 203840,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 103,
+      "label": "NANJANAGUDU OLD BUS STOP",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/NanjangudOldBS_CJR.pdf",
+      "filename": "103_NANJANAGUDU_OLD_BUS_STOP.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/103_NANJANAGUDU_OLD_BUS_STOP.pdf",
+      "size_bytes": 636729,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 104,
+      "label": "NANJANGUDU NEW BUS STOP",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/NanjangudNewBS_CJR.pdf",
+      "filename": "104_NANJANGUDU_NEW_BUS_STOP.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/104_NANJANGUDU_NEW_BUS_STOP.pdf",
+      "size_bytes": 673128,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 105,
+      "label": "NIDAGHATTA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/NIDAGATTA.pdf",
+      "filename": "105_NIDAGHATTA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/105_NIDAGHATTA.pdf",
+      "size_bytes": 227060,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 106,
+      "label": "NITTURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/NitturBS.pdf",
+      "filename": "106_NITTURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/106_NITTURU.pdf",
+      "size_bytes": 193141,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 107,
+      "label": "OOTY",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Ooty_CJR.pdf",
+      "filename": "107_OOTY.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/107_OOTY.pdf",
+      "size_bytes": 390339,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 108,
+      "label": "PANCHANAHALLI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/PANCHANALLI.pdf",
+      "filename": "108_PANCHANAHALLI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/108_PANCHANAHALLI.pdf",
+      "size_bytes": 248538,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 109,
+      "label": "PANDAVAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/PandavapuraBusStand.pdf",
+      "filename": "109_PANDAVAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/109_PANDAVAPURA.pdf",
+      "size_bytes": 285496,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 110,
+      "label": "PAVAGADA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/DAVANAGAERE_1765273554.pdf",
+      "filename": "110_PAVAGADA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/110_PAVAGADA.pdf",
+      "size_bytes": 456961,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 111,
+      "label": "PIRIYAPATTANA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Piriyapatna.pdf",
+      "filename": "111_PIRIYAPATTANA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/111_PIRIYAPATTANA.pdf",
+      "size_bytes": 191952,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 112,
+      "label": "PUNE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/PUNE.pdf",
+      "filename": "112_PUNE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/112_PUNE.pdf",
+      "size_bytes": 227495,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 113,
+      "label": "PUTTURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/PutturBusstand.pdf",
+      "filename": "113_PUTTURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/113_PUTTURU.pdf",
+      "size_bytes": 326248,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 114,
+      "label": "RAMANAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/RAMANAGARA.pdf",
+      "filename": "114_RAMANAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/114_RAMANAGARA.pdf",
+      "size_bytes": 171429,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 115,
+      "label": "RAMNATHPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Ramnathpura.pdf",
+      "filename": "115_RAMNATHPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/115_RAMNATHPURA.pdf",
+      "size_bytes": 433597,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 116,
+      "label": "RANANDURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Ranandur_MYSR.pdf",
+      "filename": "116_RANANDURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/116_RANANDURU.pdf",
+      "size_bytes": 400917,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 117,
+      "label": "SAGARA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/SAGARA_1758691798_1762852542.pdf",
+      "filename": "117_SAGARA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/117_SAGARA.pdf",
+      "size_bytes": 445152,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 118,
+      "label": "SAKHARAYAPATTANA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SAKARAYAPATNA.pdf",
+      "filename": "118_SAKHARAYAPATTANA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/118_SAKHARAYAPATTANA.pdf",
+      "size_bytes": 376558,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 119,
+      "label": "SAKLESHPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SAKALESHPURA.pdf",
+      "filename": "119_SAKLESHPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/119_SAKLESHPURA.pdf",
+      "size_bytes": 445160,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 120,
+      "label": "SALIGRAMA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Saligrama_MYSR.pdf",
+      "filename": "120_SALIGRAMA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/120_SALIGRAMA.pdf",
+      "size_bytes": 435513,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 121,
+      "label": "SARAGURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Berya_MYSR.pdf",
+      "filename": "121_SARAGURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/121_SARAGURU.pdf",
+      "size_bytes": 503472,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 122,
+      "label": "SATHANUR BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SathnurBusstand.pdf",
+      "filename": "122_SATHANUR_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/122_SATHANUR_BUS_STAND.pdf",
+      "size_bytes": 307330,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 123,
+      "label": "SHIKARIPURA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/skp_1796814003.pdf",
+      "filename": "123_SHIKARIPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/123_SHIKARIPURA.pdf",
+      "size_bytes": 237271,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 124,
+      "label": "SHIVAMOGGA",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/SHIVAMOGGA_1762846076.pdf",
+      "filename": "124_SHIVAMOGGA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/124_SHIVAMOGGA.pdf",
+      "size_bytes": 512208,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 125,
+      "label": "SIDLAGHATTA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Sidlaghatta.pdf",
+      "filename": "125_SIDLAGHATTA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/125_SIDLAGHATTA.pdf",
+      "size_bytes": 311526,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 126,
+      "label": "SIRA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Sira.pdf",
+      "filename": "126_SIRA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/126_SIRA.pdf",
+      "size_bytes": 376602,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 127,
+      "label": "SIRIGERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Sirigere.pdf",
+      "filename": "127_SIRIGERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/127_SIRIGERE.pdf",
+      "size_bytes": 312813,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 128,
+      "label": "SOMAVARAPETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Somawarapete.pdf",
+      "filename": "128_SOMAVARAPETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/128_SOMAVARAPETE.pdf",
+      "size_bytes": 48391,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 129,
+      "label": "SORABA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SORABHA.pdf",
+      "filename": "129_SORABA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/129_SORABA.pdf",
+      "size_bytes": 0,
+      "status": "failed",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "index": 130,
+      "label": "SRINGERI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SRINGERI.pdf",
+      "filename": "130_SRINGERI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/130_SRINGERI.pdf",
+      "size_bytes": 241646,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 131,
+      "label": "SRINIVASAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SVP_KLR.pdf",
+      "filename": "131_SRINIVASAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/131_SRINIVASAPURA.pdf",
+      "size_bytes": 491068,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 132,
+      "label": "SRIRANGAPATTANA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SrirangapatnaBusStand.pdf",
+      "filename": "132_SRIRANGAPATTANA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/132_SRIRANGAPATTANA.pdf",
+      "size_bytes": 439816,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 133,
+      "label": "SULLYA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/SULLYA.pdf",
+      "filename": "133_SULLYA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/133_SULLYA.pdf",
+      "size_bytes": 230524,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 134,
+      "label": "T NARASIPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/TNarasipura_CJR.pdf",
+      "filename": "134_T_NARASIPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/134_T_NARASIPURA.pdf",
+      "size_bytes": 612347,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 135,
+      "label": "TARIKERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/TARIKERE.pdf",
+      "filename": "135_TARIKERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/135_TARIKERE.pdf",
+      "size_bytes": 435980,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 136,
+      "label": "TERAKANAMBI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Terakanambi_CJR.pdf",
+      "filename": "136_TERAKANAMBI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/136_TERAKANAMBI.pdf",
+      "size_bytes": 472300,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 137,
+      "label": "THIRUVANATHAPURAM",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/THIRUVANATHAPURAM.pdf",
+      "filename": "137_THIRUVANATHAPURAM.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/137_THIRUVANATHAPURAM.pdf",
+      "size_bytes": 217242,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 138,
+      "label": "THRISSUR",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/THRISSUR.pdf",
+      "filename": "138_THRISSUR.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/138_THRISSUR.pdf",
+      "size_bytes": 307775,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 139,
+      "label": "TIPTURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Tiptur.pdf",
+      "filename": "139_TIPTURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/139_TIPTURU.pdf",
+      "size_bytes": 333943,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 140,
+      "label": "TIRUPATHI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/TIRUPATHI.pdf",
+      "filename": "140_TIRUPATHI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/140_TIRUPATHI.pdf",
+      "size_bytes": 261966,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 141,
+      "label": "TRICHY",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/TRICHY.pdf",
+      "filename": "141_TRICHY.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/141_TRICHY.pdf",
+      "size_bytes": 304663,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 142,
+      "label": "TUMAKURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Tumakur.pdf",
+      "filename": "142_TUMAKURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/142_TUMAKURU.pdf",
+      "size_bytes": 570508,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 143,
+      "label": "TURUVEKERE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Turuvekere.pdf",
+      "filename": "143_TURUVEKERE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/143_TURUVEKERE.pdf",
+      "size_bytes": 241257,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 144,
+      "label": "UDUPI",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/Udupi%20Bus%20Stand_1781761512.pdf",
+      "filename": "144_UDUPI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/144_UDUPI.pdf",
+      "size_bytes": 523922,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 145,
+      "label": "UDUPI,V S ACHARYA BUS STAND",
+      "url": "https://ksrtc.karnataka.gov.in/uploads/V%20S%20Acharya%20Bus%20Stand_1781761577.pdf",
+      "filename": "145_UDUPI_V_S_ACHARYA_BUS_STAND.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/145_UDUPI_V_S_ACHARYA_BUS_STAND.pdf",
+      "size_bytes": 702156,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 146,
+      "label": "UJIRE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/UJIRE.pdf",
+      "filename": "146_UJIRE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/146_UJIRE.pdf",
+      "size_bytes": 225271,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 147,
+      "label": "UPPINANGADI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Uppinangady.pdf",
+      "filename": "147_UPPINANGADI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/147_UPPINANGADI.pdf",
+      "size_bytes": 124928,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 148,
+      "label": "VIJAYAPURA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/VijaypuraBusStand.pdf",
+      "filename": "148_VIJAYAPURA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/148_VIJAYAPURA.pdf",
+      "size_bytes": 132669,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 149,
+      "label": "VIRAJPETE",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Virajpete.pdf",
+      "filename": "149_VIRAJPETE.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/149_VIRAJPETE.pdf",
+      "size_bytes": 70014,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 150,
+      "label": "VITLA",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/VITLA.pdf",
+      "filename": "150_VITLA.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/150_VITLA.pdf",
+      "size_bytes": 215360,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 151,
+      "label": "YAGATI",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/YAGATI.pdf",
+      "filename": "151_YAGATI.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/151_YAGATI.pdf",
+      "size_bytes": 229715,
+      "status": "downloaded",
+      "error": null
+    },
+    {
+      "index": 152,
+      "label": "YALANDURU",
+      "url": "https://ksrtc.karnataka.gov.in/storage/pdf-files/Time%20Table/Yalanduru_CJR.pdf",
+      "filename": "152_YALANDURU.pdf",
+      "local_path": "/opt/homebrew/var/www/ksrtc_search/data/pdfs/152_YALANDURU.pdf",
+      "size_bytes": 397335,
+      "status": "downloaded",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+client/dist/
+
+# Raw scraped PDFs & intermediate large data (re-generatable via `npm run etl`)
+data/pdfs/
+data/parsed_schedules.json
+data/ksrtc.db
+data/ksrtc.db-wal
+data/ksrtc.db-shm
+data/ksrtc.db.tmp
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc
