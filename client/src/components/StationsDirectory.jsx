@@ -52,7 +52,21 @@ export default function StationsDirectory({ onSelectStation }) {
           {stations.map((st) => (
             <div key={st.id} className="station-card">
               <div>
-                <h3>{st.name}</h3>
+                <h3 style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 6 }}>
+                  <span>{st.name}</span>
+                  <span
+                    style={{
+                      fontSize: "0.66rem",
+                      fontWeight: 700,
+                      padding: "2px 7px",
+                      borderRadius: 999,
+                      background: st.corporation === "NWKRTC" ? "#dbeafe" : "#fee2e2",
+                      color: st.corporation === "NWKRTC" ? "#1e40af" : "#991b1b",
+                    }}
+                  >
+                    {st.corporation || "KSRTC"}
+                  </span>
+                </h3>
                 <div className="station-card-meta">
                   {st.division && <span>{st.division}</span>}
                   <span>

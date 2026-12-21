@@ -19,7 +19,7 @@ def main():
 
     station_rows = conn.execute(
         """
-        SELECT id, name, normalized_name, division, contact_phone, pdf_url,
+        SELECT id, corporation, name, normalized_name, division, contact_phone, pdf_url,
                parse_status, row_count, last_synced_at
         FROM bus_stations
         ORDER BY id ASC
@@ -43,6 +43,7 @@ def main():
                 r["pdf_url"],
                 r["parse_status"],
                 r["row_count"],
+                r["corporation"],
             ]
         )
 

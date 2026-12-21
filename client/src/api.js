@@ -36,6 +36,37 @@ const PLACE_ALIASES = {
   YALLAPURA: "YELLAPURA",
   YALLPURA: "YELLAPURA",
   YALLPUR: "YELLAPURA",
+  YLP: "YELLAPURA",
+  SRS: "SIRSI",
+  BNG: "BENGALURU",
+  BLR: "BENGALURU",
+  MNG: "MANGALURU",
+  MYSOUR: "MYSURU",
+  MYS: "MYSURU",
+  KMT: "KUMTA",
+  DND: "DANDELI",
+  DANDALI: "DANDELI",
+  HBL: "HUBBALLI",
+  DWR: "DHARWAD",
+  DWD: "DHARWAD",
+  BGM: "BELAGAVI",
+  BELGAM: "BELAGAVI",
+  KWR: "KARWAR",
+  BTL: "BHATKAL",
+  ANK: "ANKOLA",
+  HYL: "HALIYAL",
+  GDG: "GADAGA",
+  GJD: "GAJENDRAGAD",
+  HNG: "HUNGUND",
+  KST: "KUSHTAGI",
+  BGK: "BAGALKOT",
+  VJP: "VIJAYAPURA",
+  HVR: "HAVERI",
+  RNB: "RANEBENNURU",
+  CKD: "CHIKKODI",
+  ATN: "ATHANI",
+  KOLLAPUR: "KOLHAPUR",
+  BAGALKOTE: "BAGALKOT",
   GULBARGA: "KALABURAGI",
   KALBURGI: "KALABURAGI",
   BELLARY: "BALLARI",
@@ -183,6 +214,7 @@ async function getStaticStore() {
           pdf_url: st[5],
           parse_status: st[6],
           row_count: st[7],
+          corporation: st[8] || "KSRTC",
           last_synced_at: raw.last_synced_at,
         }));
 
@@ -198,6 +230,7 @@ async function getStaticStore() {
 
           return {
             id: row[0],
+            corporation: st.corporation,
             station_id: st.id,
             bus_station: st.name,
             bus_station_norm: st.normalized_name,
@@ -214,7 +247,7 @@ async function getStaticStore() {
             contact_phone: st.contact_phone,
             division: st.division,
             pdf_url: st.pdf_url,
-            _searchText: `${st.name} ${row[2]} ${row[4]} ${row[6]} ${row[8]} ${cat}`.toUpperCase(),
+            _searchText: `${st.corporation} ${st.name} ${row[2]} ${row[4]} ${row[6]} ${row[8]} ${cat}`.toUpperCase(),
           };
         });
 
@@ -329,6 +362,7 @@ export async function fetchSearch(paramsObj) {
     via = "",
     station = "",
     service = "",
+    corp = "",
     timeFrom = "",
     timeTo = "",
     q = "",
@@ -341,6 +375,7 @@ export async function fetchSearch(paramsObj) {
   const normTo = normalizePlace(to);
   const normVia = normalizePlace(via);
   const normSt = normalizePlace(station);
+  const corpUp = corp.trim().toUpperCase();
   const stUp = station.trim().toUpperCase();
   const cats = service
     ? service
@@ -359,16 +394,19 @@ export async function fetchSearch(paramsObj) {
   const matched = [];
   for (let i = 0; i < store.schedules.length; i++) {
     const s = store.schedules[i];
-    let matchType = "direct";
+    if (corpUp && corpUp !== "ALL" && s.corporation !== corpUp) continue;
 
+    let matchType = "direct";
     if (normFrom) {
-      const isDirect = s.from_norm.includes(normFrom) || s.bus_station_norm.includes(normFrom);
-      if (normTo) {
-        if (!isDirect) {
-          if (!s.via_norm.includes(normFrom)) continue;
-          matchType = "passing";
-        }
-      } else if (!isDirect) {
+      const isDirectStand = s.bus_station_norm.includes(normFrom);
+      const isOrigin = s.from_norm.includes(normFrom);
+      if (isDirectStand) {
+        matchType = "direct";
+      } else if (isOrigin) {
+        matchType = "origin_other_stand";
+      } else if (normTo && s.via_norm.includes(normFrom)) {
+        matchType = "passing";
+      } else {
         continue;
       }
     }
@@ -401,10 +439,11 @@ export async function fetchSearch(paramsObj) {
     matched.push({ ...s, match_type: matchType });
   }
 
-  const hasPriority = Boolean(normFrom && normTo);
+  const tierRank = { direct: 0, origin_other_stand: 1, passing: 2 };
+  const hasPriority = Boolean(normFrom);
   matched.sort((a, b) => {
     if (hasPriority && a.match_type !== b.match_type) {
-      return a.match_type === "direct" ? -1 : 1;
+      return (tierRank[a.match_type] ?? 2) - (tierRank[b.match_type] ?? 2);
     }
     if (sort === "time_desc") {
       return b.departure_minutes - a.departure_minutes || a.bus_station.localeCompare(b.bus_station);

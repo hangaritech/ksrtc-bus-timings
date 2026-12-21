@@ -13,6 +13,7 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+from kannada import has_kannada, transliterate_kannada_text
 from normalize import (
     COMPILED_SERVICE_PATTERNS,
     classify_service,
@@ -62,24 +63,27 @@ def extract_text_pdftotext(pdf_path: str) -> str:
     return res.stdout or ""
 
 
-def extract_text_ocr(pdf_path: str) -> str:
+def extract_text_ocr(pdf_path: str, lang: str = "eng", dpi: int = 200, psm: str = "6") -> str:
     """Render PDF pages to PNGs via pdftoppm and OCR with tesseract."""
     with tempfile.TemporaryDirectory() as tmpdir:
         prefix = str(Path(tmpdir) / "page")
         subprocess.run(
-            ["pdftoppm", "-png", "-r", "200", pdf_path, prefix],
+            ["pdftoppm", "-png", "-r", str(dpi), pdf_path, prefix],
             capture_output=True,
-            timeout=120,
+            timeout=180,
             check=True,
         )
         pages = sorted(Path(tmpdir).glob("page-*.png"))
         texts = []
         for pg in pages:
+            cmd = ["tesseract", str(pg), "stdout", "-l", lang, "--psm", psm]
+            if psm == "6":
+                cmd.extend(["-c", "preserve_interword_spaces=1"])
             res = subprocess.run(
-                ["tesseract", str(pg), "stdout", "--psm", "6", "-c", "preserve_interword_spaces=1"],
+                cmd,
                 capture_output=True,
                 text=True,
-                timeout=60,
+                timeout=90,
             )
             texts.append(res.stdout or "")
         return "\n\f\n".join(texts)
@@ -340,13 +344,233 @@ def parse_row_tokens(line: str, station_label: str, layout_order: str):
     }
 
 
+def parse_nwkrtc_kannada_row(line: str, station_label: str):
+    """
+    Parse a Kannada OCR row from NWKRTC PDFs like YLP.pdf:
+    e.g. '1 ಉ.ಕ ಅಂಕೋಲಾ 51/52 ಯಲ್ಲಾಪುರ ಮಂಗಳೂರು ರಾಜಹಂಸ 6.45'
+    """
+    stripped = line.strip()
+    if not stripped or len(stripped) < 8:
+        return None
+    # Must end with a departure time token
+    m_time = re.search(r"(\d{1,2}[:.;]\d{2})\s*$", stripped)
+    if not m_time:
+        return None
+    dep_time, dep_minutes = parse_time_token(m_time.group(1))
+    if dep_time is None:
+        return None
+
+    prefix = stripped[: m_time.start()].strip()
+    tokens = [t.strip(" |[]().,") for t in re.split(r"\s+", prefix) if t.strip(" |[]().,")]
+    if len(tokens) < 3:
+        return None
+
+    # Find schedule number token (e.g. 51/52, 100/99, 57, 13, 3/4) — FROM and TO appear right after it!
+    sch_idx = None
+    for idx in range(1, len(tokens) - 2):
+        if re.match(r"^\d{1,4}(?:[/\-\*]\d{1,4})?[A-Za-z]?$", tokens[idx]):
+            sch_idx = idx
+            break
+
+    if sch_idx is not None and len(tokens) - sch_idx >= 3:
+        tail = tokens[sch_idx + 1 :]
+    else:
+        # Fallback: drop leading serial no if numeric
+        tail = tokens[1:] if re.match(r"^\d{1,4}[.)|\]]?$", tokens[0]) else tokens
+
+    if len(tail) < 2:
+        return None
+
+    # Check if last token in tail is a service type (e.g. ವೇಗದೂತ, ರಾಜಹಂಸ, EXPRESS)
+    service_raw = ""
+    last_en = transliterate_kannada_text(tail[-1])
+    if is_service_string(last_en):
+        service_raw = last_en
+        tail = tail[:-1]
+
+    if len(tail) < 2:
+        return None
+
+    from_en = transliterate_kannada_text(tail[0])
+    to_en = transliterate_kannada_text(tail[1])
+    via_en = transliterate_kannada_text(" - ".join(tail[2:])) if len(tail) > 2 else ""
+
+    if not from_en or not to_en or re.match(r"^\d+$", from_en) or re.match(r"^\d+$", to_en):
+        return None
+
+    return {
+        "sl_no": tokens[0] if re.match(r"^\d{1,4}$", tokens[0]) else "",
+        "from_place": from_en,
+        "from_norm": normalize_place(from_en),
+        "to_place": to_en,
+        "to_norm": normalize_place(to_en),
+        "via_places": via_en,
+        "via_norm": normalize_via(via_en),
+        "service_type": service_raw or "Express",
+        "service_category": classify_service(service_raw) if service_raw else "Express",
+        "departure_time": dep_time,
+        "departure_minutes": dep_minutes,
+    }
+
+
+def parse_nwkrtc_english_row(line: str, station_label: str, header_mode: str):
+    """
+    Parse NWKRTC English table rows across their 3 main layouts:
+      - 'time_mid':   SL NO | DEPOT/SCH | TIME | FROM | TO | VIA | [PP NO]
+      - 'srs_style':  SL NO | SCH NO | FROM | TO | DEPOT | DIV | SERVICE | TIME
+      - 'gjd_style':  SL NO | DIV | DEPOT | SCH NO | SERVICE | FROM | TO | TIME | [PF NO]
+    """
+    if is_header_or_noise_line(line):
+        return None
+    stripped = line.strip()
+    cols = [c.strip() for c in re.split(r"\s{2,}", stripped) if c.strip()]
+    if len(cols) < 4:
+        return None
+
+    # Strip leading serial number
+    sl_no = ""
+    if re.match(r"^\d{1,4}[.)]?$", cols[0]):
+        sl_no = cols[0].rstrip(".)")
+        cols = cols[1:]
+    else:
+        m_lead = re.match(r"^(\d{1,4})[.)]?\s+(.+)$", cols[0])
+        if m_lead:
+            sl_no = m_lead.group(1)
+            cols[0] = m_lead.group(2).strip()
+
+    if len(cols) < 3:
+        return None
+
+    # Layout 1: TIME appears near the beginning (cols[1] or cols[2]) -> e.g. Gadag PDFs
+    if header_mode == "time_mid":
+        time_idx = None
+        dep_time = dep_minutes = None
+        for idx in range(0, min(4, len(cols))):
+            t_s, t_m = parse_time_token(cols[idx])
+            if t_s is not None:
+                time_idx, dep_time, dep_minutes = idx, t_s, t_m
+                break
+        if time_idx is not None:
+            after = cols[time_idx + 1 :]
+            # Drop trailing platform number (single digit)
+            if after and re.match(r"^\d{1,2}$", after[-1]):
+                after = after[:-1]
+            # Sometimes DEPOT is right after TIME (e.g. SL | SCH | TIME | DEPOT | FROM | TO | VIA)
+            if len(after) >= 4:
+                # If after[0] is depot and after[1], after[2] are FROM, TO
+                from_p, to_p = after[1], after[2]
+                via_p = " - ".join(after[3:])
+            elif len(after) == 3:
+                from_p, to_p, via_p = after[0], after[1], after[2]
+            elif len(after) == 2:
+                from_p, to_p, via_p = after[0], after[1], ""
+            else:
+                return None
+            return {
+                "sl_no": sl_no,
+                "from_place": from_p,
+                "from_norm": normalize_place(from_p),
+                "to_place": to_p,
+                "to_norm": normalize_place(to_p),
+                "via_places": via_p,
+                "via_norm": normalize_via(via_p),
+                "service_type": "Express",
+                "service_category": "Express",
+                "departure_time": dep_time,
+                "departure_minutes": dep_minutes,
+            }
+
+    # Layout 2: SRS.pdf style: SCH NO | FROM | TO | DEPOT | DIV | SERVICE | TIME
+    if header_mode == "srs_style":
+        dep_time, dep_minutes = parse_time_token(cols[-1])
+        if dep_time is None:
+            return None
+        body = cols[:-1]
+        # Sometimes SCH NO and FROM are single-space glued (e.g., "18/19 MNG")
+        if body and re.match(r"^\d+(?:[/\-\*]\d+)*\s+[A-Za-z]", body[0]):
+            parts = body[0].split(None, 1)
+            body = [parts[0], parts[1]] + body[1:]
+        # Drop leading schedule number
+        if body and re.match(r"^\d[\d/\-\*A-Za-z]*$", body[0]):
+            body = body[1:]
+        if len(body) < 3:
+            return None
+        svc = body[-1] if is_service_string(body[-1]) else ""
+        from_p, to_p = body[0], body[1]
+        if not from_p or not to_p or re.match(r"^\d+$", from_p) or re.match(r"^\d+$", to_p):
+            return None
+        return {
+            "sl_no": sl_no,
+            "from_place": from_p,
+            "from_norm": normalize_place(from_p),
+            "to_place": to_p,
+            "to_norm": normalize_place(to_p),
+            "via_places": "",
+            "via_norm": "",
+            "service_type": svc or "Express",
+            "service_category": classify_service(svc) if svc else "Express",
+            "departure_time": dep_time,
+            "departure_minutes": dep_minutes,
+        }
+
+    # Layout 3: GJD style: DIV | DEPOT | SCH NO | SERVICE | FROM | TO | DEP TIME | [PF NO]
+    if header_mode == "gjd_style":
+        # Strip optional trailing platform no
+        if cols and re.match(r"^\d{1,2}$", cols[-1]):
+            cols = cols[:-1]
+        dep_time, dep_minutes = parse_time_token(cols[-1])
+        if dep_time is None or len(cols) < 4:
+            return None
+        body = cols[:-1]
+        # Find service column
+        svc_idx = None
+        for i, c in enumerate(body):
+            if is_service_string(c):
+                svc_idx = i
+                break
+        if svc_idx is not None and len(body) - svc_idx >= 3:
+            svc = body[svc_idx]
+            from_p, to_p = body[svc_idx + 1], body[svc_idx + 2]
+            via_p = " - ".join(body[svc_idx + 3 :])
+            return {
+                "sl_no": sl_no,
+                "from_place": from_p,
+                "from_norm": normalize_place(from_p),
+                "to_place": to_p,
+                "to_norm": normalize_place(to_p),
+                "via_places": via_p,
+                "via_norm": normalize_via(via_p),
+                "service_type": svc,
+                "service_category": classify_service(svc),
+                "departure_time": dep_time,
+                "departure_minutes": dep_minutes,
+            }
+
+    return None
+
+
+def detect_nwkrtc_mode(lines):
+    top = "\n".join(lines[:20]).upper()
+    for l in lines[:20]:
+        u = l.upper()
+        if "TIME" in u and "FROM" in u and u.find("TIME") < u.find("FROM"):
+            return "time_mid"
+        if "TYPE OF SER" in u and "FROM" in u and u.find("TYPE OF SER") < u.find("FROM"):
+            return "gjd_style"
+    if "PÀæ.¸ÀA" in "\n".join(lines[:10]) or "WÀlPÀ" in "\n".join(lines[:10]):
+        return "srs_style"
+    return "standard"
+
+
 def parse_single_pdf(entry):
+    corp = entry.get("corporation", "KSRTC")
     label = entry["label"]
     url = entry["url"]
     filename = entry["filename"]
     local_path = entry["local_path"]
 
     station_base = {
+        "corporation": corp,
         "name": label,
         "normalized_name": normalize_place(label),
         "header_title": None,
@@ -367,8 +591,23 @@ def parse_single_pdf(entry):
     try:
         text = extract_text_pdftotext(local_path)
         method = "pdftotext"
-        if is_corrupted_text(text):
-            text = extract_text_ocr(local_path)
+        use_kannada_ocr = False
+
+        if corp == "NWKRTC":
+            kan_chars = len(re.findall(r"[\u0C80-\u0CFF]", text))
+            eng_words = len(
+                re.findall(
+                    r"\b(?:EXPRESS|ORDINARY|RAJAHAMSA|SLEEPER|VOLVO|HUBBALLI|HUBLI|BELAGAVI|BELGAUM|DHARWAD|BANGALORE|BENGALURU|SIRSI|YELLAPUR|GADAG|BAGALKOT|HAVERI|KARWAR|KUMTA|FROM|TO)\b",
+                    text,
+                    re.I,
+                )
+            )
+            if eng_words < 5 and (kan_chars >= 20 or is_corrupted_text(text)):
+                text = extract_text_ocr(local_path, lang="kan", dpi=300, psm="4")
+                method = "ocr_kan"
+                use_kannada_ocr = True
+        elif is_corrupted_text(text):
+            text = extract_text_ocr(local_path, lang="eng", dpi=200, psm="6")
             method = "ocr"
 
         lines = [l for l in text.splitlines() if l.strip()]
@@ -378,10 +617,19 @@ def parse_single_pdf(entry):
 
         division, header_title, phone = extract_header_metadata(lines)
         layout_order = detect_layout_order(lines)
+        nwk_mode = detect_nwkrtc_mode(lines) if corp == "NWKRTC" and not use_kannada_ocr else "standard"
 
         rows = []
         for line in lines:
-            parsed = parse_row_tokens(line, label, layout_order)
+            parsed = None
+            if use_kannada_ocr:
+                parsed = parse_nwkrtc_kannada_row(line, label)
+            elif corp == "NWKRTC" and nwk_mode != "standard":
+                parsed = parse_nwkrtc_english_row(line, label, nwk_mode)
+                if not parsed:
+                    parsed = parse_row_tokens(line, label, layout_order)
+            else:
+                parsed = parse_row_tokens(line, label, layout_order)
             if parsed:
                 rows.append(parsed)
 
@@ -409,6 +657,7 @@ def main():
         for i, (station, rows) in enumerate(pool.map(parse_single_pdf, files), start=1):
             stations.append(station)
             for r in rows:
+                r["corporation"] = station["corporation"]
                 r["bus_station"] = station["name"]
                 r["bus_station_norm"] = station["normalized_name"]
                 r["pdf_filename"] = station["pdf_filename"]

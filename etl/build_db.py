@@ -21,6 +21,7 @@ DROP TABLE IF EXISTS bus_stations;
 
 CREATE TABLE bus_stations (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
+  corporation TEXT NOT NULL DEFAULT 'KSRTC',
   name TEXT NOT NULL,
   normalized_name TEXT NOT NULL,
   header_title TEXT,
@@ -36,6 +37,7 @@ CREATE TABLE bus_stations (
 
 CREATE TABLE bus_schedules (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
+  corporation TEXT NOT NULL DEFAULT 'KSRTC',
   station_id INTEGER NOT NULL REFERENCES bus_stations(id),
   bus_station TEXT NOT NULL,
   bus_station_norm TEXT NOT NULL,
@@ -52,6 +54,7 @@ CREATE TABLE bus_schedules (
   departure_minutes INTEGER NOT NULL
 );
 
+CREATE INDEX idx_sched_corp ON bus_schedules(corporation);
 CREATE INDEX idx_sched_station_id ON bus_schedules(station_id);
 CREATE INDEX idx_sched_station_norm ON bus_schedules(bus_station_norm);
 CREATE INDEX idx_sched_from_norm ON bus_schedules(from_norm);
@@ -93,11 +96,12 @@ def main():
             cur = conn.execute(
                 """
                 INSERT INTO bus_stations (
-                  name, normalized_name, header_title, division, contact_phone,
+                  corporation, name, normalized_name, header_title, division, contact_phone,
                   pdf_url, pdf_filename, parse_status, parse_method, row_count, last_synced_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
+                    s.get("corporation", "KSRTC"),
                     s["name"],
                     s["normalized_name"],
                     s.get("header_title"),
@@ -115,6 +119,7 @@ def main():
 
         schedule_tuples = [
             (
+                r.get("corporation", "KSRTC"),
                 station_id_map[r["pdf_filename"]],
                 r["bus_station"],
                 r["bus_station_norm"],
@@ -137,11 +142,11 @@ def main():
         conn.executemany(
             """
             INSERT INTO bus_schedules (
-              station_id, bus_station, bus_station_norm, sl_no,
+              corporation, station_id, bus_station, bus_station_norm, sl_no,
               from_place, from_norm, to_place, to_norm,
               via_places, via_norm, service_type, service_category,
               departure_time, departure_minutes
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             schedule_tuples,
         )

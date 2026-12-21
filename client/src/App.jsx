@@ -66,6 +66,7 @@ export default function App() {
   const [station, setStation] = useState("");
   const [q, setQ] = useState("");
   const [selectedServices, setSelectedServices] = useState([]);
+  const [corp, setCorp] = useState("ALL");
   const [timePreset, setTimePreset] = useState("all");
   const [timeFrom, setTimeFrom] = useState("");
   const [timeTo, setTimeTo] = useState("");
@@ -95,6 +96,7 @@ export default function App() {
           station: station.trim(),
           q: q.trim(),
           service: selectedServices.join(","),
+          corp,
           timeFrom,
           timeTo,
           sort,
@@ -108,7 +110,7 @@ export default function App() {
         setLoading(false);
       }
     },
-    [from, to, via, station, q, selectedServices, timeFrom, timeTo, sort, page]
+    [from, to, via, station, q, selectedServices, corp, timeFrom, timeTo, sort, page]
   );
 
   // Auto-search when filters or page change (debounced)
@@ -118,7 +120,7 @@ export default function App() {
       runSearch(page);
     }, 180);
     return () => clearTimeout(t);
-  }, [activeTab, from, to, via, station, q, selectedServices, timeFrom, timeTo, sort, page, runSearch]);
+  }, [activeTab, from, to, via, station, q, selectedServices, corp, timeFrom, timeTo, sort, page, runSearch]);
 
   const nowMinutes = useMemo(() => {
     const d = new Date();
@@ -144,6 +146,7 @@ export default function App() {
     setStation("");
     setQ("");
     setSelectedServices([]);
+    setCorp("ALL");
     setTimePreset("all");
     setTimeFrom("");
     setTimeTo("");
@@ -213,11 +216,11 @@ export default function App() {
               <Bus size={24} />
             </div>
             <div>
-              <h1>KSRTC Karnataka Bus Timings</h1>
+              <h1>Karnataka RTC Bus Timings (KSRTC &amp; NWKRTC)</h1>
               <div className="brand-sub">
                 {stats
-                  ? `${stats.total_schedules.toLocaleString()} departures indexed across ${stats.active_stations} official KSRTC Bus Stands`
-                  : "Official KSRTC Karnataka Bus Stand Timetable Search Engine"}
+                  ? `${stats.total_schedules.toLocaleString()} departures indexed across ${stats.active_stations} official KSRTC & NWKRTC Bus Stands`
+                  : "Official KSRTC & NWKRTC Karnataka Bus Stand Timetable Search Engine"}
               </div>
             </div>
           </div>
@@ -433,6 +436,18 @@ export default function App() {
               <div className="toolbar-right">
                 <select
                   className="select-input"
+                  value={corp}
+                  onChange={(e) => {
+                    setCorp(e.target.value);
+                    setPage(1);
+                  }}
+                >
+                  <option value="ALL">All Corporations (KSRTC + NWKRTC)</option>
+                  <option value="KSRTC">KSRTC Only</option>
+                  <option value="NWKRTC">NWKRTC Only</option>
+                </select>
+                <select
+                  className="select-input"
                   value={sort}
                   onChange={(e) => {
                     setSort(e.target.value);
@@ -514,7 +529,27 @@ export default function App() {
                               <div className="stand-name">
                                 <Building2 size={14} style={{ color: "#b91c1c", flexShrink: 0 }} />
                                 <span>{r.bus_station}</span>
+                                <span
+                                  style={{
+                                    fontSize: "0.66rem",
+                                    fontWeight: 700,
+                                    padding: "1px 6px",
+                                    borderRadius: 999,
+                                    background: r.corporation === "NWKRTC" ? "#dbeafe" : "#fee2e2",
+                                    color: r.corporation === "NWKRTC" ? "#1e40af" : "#991b1b",
+                                  }}
+                                >
+                                  {r.corporation || "KSRTC"}
+                                </span>
                               </div>
+                              {r.match_type === "origin_other_stand" && (
+                                <span
+                                  className="passing-tag"
+                                  style={{ background: "#fef3c7", color: "#92400e" }}
+                                >
+                                  Timed at {r.bus_station} (originates {r.from_place})
+                                </span>
+                              )}
                               {r.match_type === "passing" && (
                                 <span className="passing-tag">Passes via {from}</span>
                               )}

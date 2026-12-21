@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T17:26:35.696861+00:00",
-  "total_stations": 152,
-  "parsed_ok": 148,
+  "generated_at": "2026-12-21T06:09:53.510080+00:00",
+  "total_stations": 215,
+  "parsed_ok": 206,
   "ocr_used": 11,
-  "empty_or_failed": 4,
-  "total_schedules": 44412,
+  "empty_or_failed": 9,
+  "total_schedules": 64647,
   "problem_stations": [
     {
       "name": "CHANNAPATTANA",
@@ -28,6 +28,36 @@
       "name": "VITLA",
       "status": "empty",
       "method": "ocr",
+      "error": null
+    },
+    {
+      "name": "Bagalkot",
+      "status": "empty",
+      "method": "pdftotext",
+      "error": null
+    },
+    {
+      "name": "Kumta",
+      "status": "failed",
+      "method": "none",
+      "error": "Command '['pdftoppm', '-png', '-r', '300', '/opt/homebrew/var/www/ksrtc_search/data/pdfs/195_NWKRTC_Kumta.pdf', '/var/folders/zm/37zdp6xn0bb3kps0k63knc380000gp/T/tmpsb1k82ma/page']' timed out after 180 seconds"
+    },
+    {
+      "name": "Haliyal",
+      "status": "empty",
+      "method": "pdftotext",
+      "error": null
+    },
+    {
+      "name": "Dandeli",
+      "status": "empty",
+      "method": "pdftotext",
+      "error": null
+    },
+    {
+      "name": "Alnavar",
+      "status": "empty",
+      "method": "pdftotext",
       "error": null
     }
   ]

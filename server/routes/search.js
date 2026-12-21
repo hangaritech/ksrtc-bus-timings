@@ -53,7 +53,7 @@ router.get("/stations", (req, res) => {
       const rawLike = `%${q.toUpperCase()}%`;
       const rows = db
         .prepare(
-          `SELECT id, name, normalized_name, header_title, division, contact_phone,
+          `SELECT id, corporation, name, normalized_name, header_title, division, contact_phone,
                   pdf_url, parse_status, parse_method, row_count, last_synced_at
            FROM bus_stations
            WHERE normalized_name LIKE ? OR UPPER(name) LIKE ? OR UPPER(COALESCE(division, '')) LIKE ?
@@ -65,7 +65,7 @@ router.get("/stations", (req, res) => {
 
     const rows = db
       .prepare(
-        `SELECT id, name, normalized_name, header_title, division, contact_phone,
+        `SELECT id, corporation, name, normalized_name, header_title, division, contact_phone,
                 pdf_url, parse_status, parse_method, row_count, last_synced_at
          FROM bus_stations
          ORDER BY name ASC`
@@ -167,6 +167,7 @@ router.get("/search", (req, res) => {
       station = "",
       stationId = "",
       service = "",
+      corp = "",
       timeFrom = "",
       timeTo = "",
       q = "",
@@ -186,16 +187,27 @@ router.get("/search", (req, res) => {
       const normFrom = normalizePlace(from);
       const likeFrom = `%${normFrom}%`;
       if (to.trim()) {
-        // Match direct departures from X OR buses passing via X towards Y
-        where.push("(s.from_norm LIKE ? OR s.bus_station_norm LIKE ? OR s.via_norm LIKE ?)");
+        // 3 tiers:
+        // 1) 'direct'             -> Bus Stand IS From (exact departure time from From)
+        // 2) 'origin_other_stand' -> Bus originates at From, but timed at another stand (e.g. Sagara)
+        // 3) 'passing'            -> Bus passes via From towards To
+        where.push("(s.bus_station_norm LIKE ? OR s.from_norm LIKE ? OR s.via_norm LIKE ?)");
         params.push(likeFrom, likeFrom, likeFrom);
         matchTypeExpr =
-          "CASE WHEN (s.from_norm LIKE ? OR s.bus_station_norm LIKE ?) THEN 'direct' ELSE 'passing' END";
+          "CASE WHEN s.bus_station_norm LIKE ? THEN 'direct' WHEN s.from_norm LIKE ? THEN 'origin_other_stand' ELSE 'passing' END";
         matchTypeParams.push(likeFrom, likeFrom);
       } else {
-        where.push("(s.from_norm LIKE ? OR s.bus_station_norm LIKE ?)");
+        where.push("(s.bus_station_norm LIKE ? OR s.from_norm LIKE ?)");
         params.push(likeFrom, likeFrom);
+        matchTypeExpr =
+          "CASE WHEN s.bus_station_norm LIKE ? THEN 'direct' ELSE 'origin_other_stand' END";
+        matchTypeParams.push(likeFrom);
       }
+    }
+
+    if (corp.trim() && corp.toUpperCase() !== "ALL") {
+      where.push("s.corporation = ?");
+      params.push(corp.trim().toUpperCase());
     }
 
     if (to.trim()) {
@@ -270,7 +282,10 @@ router.get("/search", (req, res) => {
 
     const whereSql = where.length > 0 ? `WHERE ${where.join(" AND ")}` : "";
 
-    const matchPriority = matchTypeParams.length > 0 ? "CASE WHEN match_type = 'direct' THEN 0 ELSE 1 END, " : "";
+    const matchPriority =
+      matchTypeParams.length > 0
+        ? "CASE match_type WHEN 'direct' THEN 0 WHEN 'origin_other_stand' THEN 1 ELSE 2 END, "
+        : "";
     let orderBy = `${matchPriority}s.departure_minutes ASC, s.bus_station ASC`;
     if (sort === "time_desc") {
       orderBy = `${matchPriority}s.departure_minutes DESC, s.bus_station ASC`;
@@ -285,7 +300,7 @@ router.get("/search", (req, res) => {
     const rows = db
       .prepare(
         `SELECT
-           s.id, s.station_id, s.bus_station, s.sl_no,
+           s.id, s.corporation, s.station_id, s.bus_station, s.sl_no,
            s.from_place, s.from_norm, s.to_place, s.to_norm,
            s.via_places, s.service_type, s.service_category,
            s.departure_time, s.departure_minutes,
