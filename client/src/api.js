@@ -363,6 +363,7 @@ export async function fetchSearch(paramsObj) {
     station = "",
     service = "",
     corp = "",
+    directOnly = false,
     timeFrom = "",
     timeTo = "",
     q = "",
@@ -396,12 +397,15 @@ export async function fetchSearch(paramsObj) {
     const s = store.schedules[i];
     if (corpUp && corpUp !== "ALL" && s.corporation !== corpUp) continue;
 
+    const isDirectOnly = directOnly === true || directOnly === "true" || directOnly === "1";
     let matchType = "direct";
     if (normFrom) {
       const isDirectStand = s.bus_station_norm.includes(normFrom);
       const isOrigin = s.from_norm.includes(normFrom);
       if (isDirectStand) {
         matchType = "direct";
+      } else if (isDirectOnly) {
+        continue;
       } else if (isOrigin) {
         matchType = "origin_other_stand";
       } else if (normTo && s.via_norm.includes(normFrom)) {

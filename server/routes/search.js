@@ -168,6 +168,7 @@ router.get("/search", (req, res) => {
       stationId = "",
       service = "",
       corp = "",
+      directOnly = "",
       timeFrom = "",
       timeTo = "",
       q = "",
@@ -183,10 +184,16 @@ router.get("/search", (req, res) => {
     let matchTypeExpr = "'direct'";
     const matchTypeParams = [];
 
+    const isDirectOnly = directOnly === "true" || directOnly === "1";
+
     if (from.trim()) {
       const normFrom = normalizePlace(from);
       const likeFrom = `%${normFrom}%`;
-      if (to.trim()) {
+      if (isDirectOnly) {
+        where.push("s.bus_station_norm LIKE ?");
+        params.push(likeFrom);
+        matchTypeExpr = "'direct'";
+      } else if (to.trim()) {
         // 3 tiers:
         // 1) 'direct'             -> Bus Stand IS From (exact departure time from From)
         // 2) 'origin_other_stand' -> Bus originates at From, but timed at another stand (e.g. Sagara)

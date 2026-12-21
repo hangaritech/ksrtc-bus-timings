@@ -67,6 +67,7 @@ export default function App() {
   const [q, setQ] = useState("");
   const [selectedServices, setSelectedServices] = useState([]);
   const [corp, setCorp] = useState("ALL");
+  const [directOnly, setDirectOnly] = useState(false);
   const [timePreset, setTimePreset] = useState("all");
   const [timeFrom, setTimeFrom] = useState("");
   const [timeTo, setTimeTo] = useState("");
@@ -97,6 +98,7 @@ export default function App() {
           q: q.trim(),
           service: selectedServices.join(","),
           corp,
+          directOnly: directOnly ? "true" : "",
           timeFrom,
           timeTo,
           sort,
@@ -110,7 +112,7 @@ export default function App() {
         setLoading(false);
       }
     },
-    [from, to, via, station, q, selectedServices, corp, timeFrom, timeTo, sort, page]
+    [from, to, via, station, q, selectedServices, corp, directOnly, timeFrom, timeTo, sort, page]
   );
 
   // Auto-search when filters or page change (debounced)
@@ -120,7 +122,7 @@ export default function App() {
       runSearch(page);
     }, 180);
     return () => clearTimeout(t);
-  }, [activeTab, from, to, via, station, q, selectedServices, corp, timeFrom, timeTo, sort, page, runSearch]);
+  }, [activeTab, from, to, via, station, q, selectedServices, corp, directOnly, timeFrom, timeTo, sort, page, runSearch]);
 
   const nowMinutes = useMemo(() => {
     const d = new Date();
@@ -147,6 +149,7 @@ export default function App() {
     setQ("");
     setSelectedServices([]);
     setCorp("ALL");
+    setDirectOnly(false);
     setTimePreset("all");
     setTimeFrom("");
     setTimeTo("");
@@ -434,6 +437,32 @@ export default function App() {
               </div>
 
               <div className="toolbar-right">
+                <label
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 6,
+                    fontSize: "0.82rem",
+                    fontWeight: 600,
+                    color: "#334155",
+                    background: "#fff",
+                    border: "1px solid #e2e8f0",
+                    borderRadius: 8,
+                    padding: "6px 10px",
+                    cursor: "pointer",
+                  }}
+                  title="Show only departures directly timed at the searched From Bus Stand"
+                >
+                  <input
+                    type="checkbox"
+                    checked={directOnly}
+                    onChange={(e) => {
+                      setDirectOnly(e.target.checked);
+                      setPage(1);
+                    }}
+                  />
+                  Direct from Bus Stand only
+                </label>
                 <select
                   className="select-input"
                   value={corp}

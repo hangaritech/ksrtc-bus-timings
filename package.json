@@ -1,6 +1,6 @@
 {
   "name": "ksrtc-search",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "KSRTC Karnataka Bus Timings Search Engine (PDF ETL + SQLite FTS5 + Express + React)",
   "type": "module",
   "scripts": {

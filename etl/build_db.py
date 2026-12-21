@@ -6,6 +6,7 @@ from data/parsed_schedules.json.
 
 import json
 import sqlite3
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -75,11 +76,52 @@ CREATE VIRTUAL TABLE schedules_fts USING fts5(
 """
 
 
+def enrich_missing_via(schedules):
+    """
+    Cross-enrich rows that lack a Via column (common in NWKRTC PDFs like YLP.pdf & SRS.pdf)
+    using the most frequent known via_places for the same (from_norm, to_norm) route
+    (or its reverse direction if no forward entry has via).
+    """
+    forward_counts = defaultdict(Counter)
+    for r in schedules:
+        vp = (r.get("via_places") or "").strip()
+        vn = (r.get("via_norm") or "").strip()
+        fn, tn = r.get("from_norm", ""), r.get("to_norm", "")
+        if vp and vn and fn and tn and fn != tn:
+            forward_counts[(fn, tn)][(vp, vn)] += 1
+
+    best_forward = {pair: cnt.most_common(1)[0][0] for pair, cnt in forward_counts.items()}
+
+    enriched = 0
+    for r in schedules:
+        if (r.get("via_places") or "").strip():
+            continue
+        fn, tn = r.get("from_norm", ""), r.get("to_norm", "")
+        if not fn or not tn or fn == tn:
+            continue
+        match = best_forward.get((fn, tn))
+        if match:
+            r["via_places"], r["via_norm"] = match
+            enriched += 1
+        else:
+            rev = best_forward.get((tn, fn))
+            if rev:
+                vp_rev, vn_rev = rev
+                # Reverse the via stop order for the return direction
+                r["via_places"] = " - ".join(reversed([p.strip() for p in vp_rev.replace(",", "-").split("-") if p.strip()]))
+                r["via_norm"] = " | ".join(reversed([p.strip() for p in vn_rev.split("|") if p.strip()]))
+                enriched += 1
+    return enriched
+
+
 def main():
     payload = json.loads(PARSED_PATH.read_text(encoding="utf-8"))
     stations = payload["stations"]
     schedules = payload["schedules"]
     synced_at = payload.get("generated_at") or datetime.now(timezone.utc).isoformat()
+
+    enriched_count = enrich_missing_via(schedules)
+    print(f"Cross-enriched missing Via stops on {enriched_count} schedules from matching routes.")
 
     tmp_db = DATA_DIR / "ksrtc.db.tmp"
     if tmp_db.exists():
